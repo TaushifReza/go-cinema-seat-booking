@@ -1,5 +1,11 @@
 package booking
 
+import "errors"
+
+var (
+	ErrorSeatAlreadyBooked = errors.New("seat already taken")
+)
+
 type Booking struct {
 	ID      string
 	MovieID string
